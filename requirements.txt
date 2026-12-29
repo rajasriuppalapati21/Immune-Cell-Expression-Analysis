@@ -7,3 +7,15 @@ seaborn
 scipy
 h5py
 jupyter
+
+What these packages are used for
+
+Scanpy - Single-cell RNA-seq analysis
+AnnData - Stores single-cell datasets
+Pandas - Data manipulation
+NumPy - Numerical computation
+Matplotlib - Plot generation
+Seaborn - Statistical visualization
+SciPy - Scientific computing
+h5py - Reads and writes HDF5 files
+Jupyter - Runs notebooks
