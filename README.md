@@ -24,6 +24,7 @@ The analysis was performed using Python and Scanpy in Google Colab.
 ## 3. Dataset Information
 
 **Dataset:** Immune cells from an integrated dataset of 20 donors.
+**Data portal**: CZ CELLxGENE Discover
 
 **Dataset characteristics:**
 - Selected cells: 700
@@ -31,7 +32,9 @@ The analysis was performed using Python and Scanpy in Google Colab.
 - Donors: 20
 - Tissue sources: Endometrium and myometrium
 
-The 700 cells were selected proportionally across the existing cell-type annotations to retain representation from different annotated populations.
+The dataset contains single-cell RNA sequencing data from human
+endometrial and myometrial tissues. A subset of 700 cells was
+selected for this project.
 
 ## 4. Tools and Technologies
 
