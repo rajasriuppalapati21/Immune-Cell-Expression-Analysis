@@ -24,6 +24,7 @@ The analysis was performed using Python and Scanpy in Google Colab.
 ## 3. Dataset Information
 
 **Dataset:** Immune cells from an integrated dataset of 20 donors.
+
 **Data portal**: CZ CELLxGENE Discover
 
 **Dataset characteristics:**
